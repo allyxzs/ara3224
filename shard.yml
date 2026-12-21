@@ -1,0 +1,10 @@
+name: ara3224
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Leatherwork Quote Builder — builds an honest leatherwork quote from materials, bench time and margin (ARA 3224, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3224:
+    main: src/main.cr
